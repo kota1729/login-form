@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ログインフォーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        <h1>ログインフォーム</h1>
+        <form>
+            <label for="email">メールアドレス</label>
+            <input type="email" name="email" id="email" autocomplete="off" required>
+            <p class="error-message" id="emailError"></p>
+
+            <label for="password">パスワード</label>
+            <div class="password-wrapper">
+                <input type="password" name="password" id="password" autocomplete="off" required>
+                <button type="button" id="togglePassword">見る</button>
+            </div>
+            <p class="strength-message" id="passwordStrength"></p>
+
+            <button type="reset" class="btn">リセット</button>
+            <button type="submit" class="btn">ログイン</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+}
+
+.login-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border: 2px solid #ffc3a0;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+.login-box input:focus {
+    border-color: #ff6f91;
+    box-shadow: 0 0 8px rgba(255, 111, 145, 0.4);
+}
+
+.error-message {
+    color: #ff3d76;
+    font-size: 13px;
+    text-align: left;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    min-height: 16px;
+}
+
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0 20px;
+}
+.password-wrapper input {
+    margin: 0;
+    flex: 1;
+}
+.password-wrapper button {
+    padding: 10px 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ffe0e9;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.strength-message {
+    font-size: 13px;
+    text-align: left;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    min-height: 16px;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px;
+}
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+button[type="submit"] {
+    background-color: #ff6f91;
+    color: white;
+}
+button[type="submit"]:hover {
+    background-color: #ff4d76;
+    transform: scale(1.05);
+}
+button[type="reset"] {
+    background-color: #f0f0f0;
+    color: #666;
+}
+button[type="reset"]:hover {
+    background-color: #ddd;
+}
